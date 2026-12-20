@@ -1,5 +1,6 @@
 #!/bin/bash
 set -e
+flutter create --platforms=android --project-name novabeat .
 
 echo "==> إنشاء ملفات Android الحديثة لمشروع NovaBeat..."
 
