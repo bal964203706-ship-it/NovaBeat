@@ -6,7 +6,7 @@ workflows:
       flutter: stable
       java: 17
     scripts:
-      - name: Setup project files
+      - name: Setup Android files
         script: bash script_part1.sh
       - name: Flutter Clean
         script: flutter clean
