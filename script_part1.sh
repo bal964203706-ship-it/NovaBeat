@@ -1,6 +1,11 @@
 #!/bin/bash
 set -e
+
+echo "==> إنشاء هيكل الأندرويد الرسمي..."
 flutter create --platforms=android --project-name novabeat .
+
+# حذف ملفات kts لتجنب التعارض مع ملفات gradle العادية
+rm -f android/build.gradle.kts android/settings.gradle.kts android/app/build.gradle.kts
 
 echo "==> إنشاء ملفات Android الحديثة لمشروع NovaBeat..."
 
