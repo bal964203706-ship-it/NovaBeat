@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import '../models/song_model.dart';
 import '../theme/app_theme.dart';
